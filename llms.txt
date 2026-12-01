@@ -19,6 +19,12 @@
 - [Contacto](https://aicompanyco.com/contacto/)
 - [Blog](https://aicompanyco.com/blog/)
 
+## Casos de clientes
+- [Cómo ASOERC controla compras por pesaje, préstamos y caja en dos bodegas](https://aicompanyco.com/casos/asoerc/)
+- [Cómo un taller de corte láser sabe qué lámina tiene y dónde caben las piezas de cada pedido](https://aicompanyco.com/casos/ferre-laser/)
+- [Cómo una empresa de metales cotiza y controla su material por peso](https://aicompanyco.com/casos/jd-metales/)
+- [Cómo un depósito de madera registra la producción, paga por tarea y lleva la cartera](https://aicompanyco.com/casos/maderas-montoya/)
+
 ## Guías por servicio
 
 ### Software a la medida

@@ -25,9 +25,9 @@
     "description": "Controla inventario, producción, cartera y nómina con un sistema adaptado a las medidas y procesos de tu depósito de madera.",
     "noindex": false,
     "file": "sistemas/para-depositos-de-madera/index.html",
-    "hash": "cbd03662cb18c6dbf874fa1ef08d43dcd66c967ff4d3e477b6a9b821bc156ff0",
-    "contentHash": "4635a31573ce25eaba34a76f87c4e32ab95166ddd6db5992dc5dfa9ca5353f87",
-    "lastmod": "2026-10-13"
+    "hash": "3be85ef002ea2428d29e579c11bd868ddf408798ec539a3239e2ae2373be5fb6",
+    "contentHash": "e1b5d89ba06cac8e72a80de46d516fa32d12125147e5671a39875048ada2f9c9",
+    "lastmod": "2026-12-01"
   },
   {
     "route": "/sistemas/para-corte-laser/",
@@ -35,9 +35,9 @@
     "description": "Software para talleres de corte láser: inventario por peso, pedidos, producción, cotización y cartera según tu operación.",
     "noindex": false,
     "file": "sistemas/para-corte-laser/index.html",
-    "hash": "ebf7f0e942416d6f9c3691026114435c2ce4e0cc5aabb70fe78e3e7a53e83f50",
-    "contentHash": "08fbc292539ad4dda015ccd10768d0b813b3d2f9156a1121206d53ebc26d0832",
-    "lastmod": "2026-10-13"
+    "hash": "337a3bcb476d3f3a57809ea1d7ee9f1d92a0289036a9046b432be557d3d907bd",
+    "contentHash": "4e1355261f0d9642f93ed6f65dea02a9e367c1f6ef0fb8e3c677075d65322a1f",
+    "lastmod": "2026-12-01"
   },
   {
     "route": "/sistemas/para-ferreterias/",
@@ -55,9 +55,9 @@
     "description": "Sistema para recicladoras: compras por material, pesaje, liquidación, bodegas, ventas y caja con una operación organizada.",
     "noindex": false,
     "file": "sistemas/para-reciclaje/index.html",
-    "hash": "a0ae803f230b0af9066f2075ae4b962077451211adfaf2168ded7fc93cc65d05",
-    "contentHash": "ab25d0764e45818d49d54bfb56369d159f8cf57fa045ce371bed97851ae1586b",
-    "lastmod": "2026-10-28"
+    "hash": "f4f35dbba18098695dfb97f1cd5a65b032b7de483bed07da5087c520e5460ee7",
+    "contentHash": "802194e915dab5c3fa1104932b995e7cc5e23af9ed03bcd5a71df596412495e0",
+    "lastmod": "2026-12-01"
   },
   {
     "route": "/sistemas/para-canchas-sinteticas/",
@@ -175,9 +175,49 @@
     "description": "Conoce el trabajo de AI Company CO con Maderas Montoya, Ferre Láser, Láser Ejecutivo y ASOERC: software adaptado a procesos reales.",
     "noindex": false,
     "file": "casos/index.html",
-    "hash": "95dc4a4456bbb8485781ffffcaedb04d99881ddab7fbabcdb3a0133c386af2f6",
-    "contentHash": "fd860763f500db63145ea6e46086ce5195cb4699b7bae2d3609ac8dea7c59c81",
-    "lastmod": "2026-11-16"
+    "hash": "ad9306d5ef14d345c9620a5fd593850a2e6b2d38eab6320c16bbcb5620e0585a",
+    "contentHash": "9650c4f31e8ee2e3c83120193f51ce930ff788271ea72fd3f258fb96e0650a1e",
+    "lastmod": "2026-12-01"
+  },
+  {
+    "route": "/casos/asoerc/",
+    "title": "Caso ASOERC: software para reciclaje con compras por pesaje y caja | AI Company CO",
+    "description": "Cómo ASOERC controla compras por pesaje, préstamos a recicladores, caja y nómina en dos bodegas con un sistema construido por AI Company CO.",
+    "noindex": false,
+    "file": "casos/asoerc/index.html",
+    "hash": "864b717f1c811a5bdc711bc94b05c52725509a4d2bf4b2d149503a33b1562fc9",
+    "contentHash": "fde67e659ecd5d2269be93edffd8119e77a4ec8261d17aa090fcff32bf84c16c",
+    "lastmod": "2026-12-01"
+  },
+  {
+    "route": "/casos/ferre-laser/",
+    "title": "Caso Ferre Láser: inventario de láminas y retazos con lectura de planos DXF | AI Company CO",
+    "description": "Cómo un taller de corte láser conecta inventario de láminas y retazos, pedidos, caja y cartera, y encuentra dónde caben las piezas de cada plano DXF.",
+    "noindex": false,
+    "file": "casos/ferre-laser/index.html",
+    "hash": "547ae35359bb6caf65ac502adc3d3cab999932795cc3bea0e28e289e7ca5a4c8",
+    "contentHash": "02c5c6c0384716ee646d243ae6a178c0a6a2fba433f467698db9c36a53ca2ccd",
+    "lastmod": "2026-12-01"
+  },
+  {
+    "route": "/casos/jd-metales/",
+    "title": "Caso JD Metales: cotizador e inventario por peso para metalmecánica | AI Company CO",
+    "description": "Cómo una empresa de metales cotiza y controla su material por peso y calibre, con conversión de medidas a peso y margen, sobre un sistema ya probado.",
+    "noindex": false,
+    "file": "casos/jd-metales/index.html",
+    "hash": "ab308190445e008fc6d3ac17715851e86074dcf516d36bb82674e05ab2784873",
+    "contentHash": "79b9aea3c510272b8f6895a2bd2dbf4c711a8728b5249235f97af21673287332",
+    "lastmod": "2026-12-01"
+  },
+  {
+    "route": "/casos/maderas-montoya/",
+    "title": "Caso Maderas Montoya: producción, pagos por tarea y cartera para madera | AI Company CO",
+    "description": "Cómo un depósito de madera registra la producción de cada persona, paga por tarea y lleva cartera y costos por sede con un sistema a medida.",
+    "noindex": false,
+    "file": "casos/maderas-montoya/index.html",
+    "hash": "dbabccc3b5152b687f2ba03e4c972d14dcc4463a5c64ecc61a077f95dbfd9608",
+    "contentHash": "2b1fc600885237bbf95336bbdb719eb3efd72a7b5eb3b36abcb8e9cc85cc8bbf",
+    "lastmod": "2026-12-01"
   },
   {
     "route": "/precios/",

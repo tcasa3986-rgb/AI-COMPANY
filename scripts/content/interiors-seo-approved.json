@@ -141,18 +141,22 @@
       "#asoerc",
       "#laser-ejecutivo",
       "/assets/work/maderas-inventario.jpg",
+      "/casos/maderas-montoya/",
       "/contacto/",
       "#indice-casos",
       "/servicios/apps-empresariales/",
       "/assets/work/ferre-inventario-retales.jpg",
+      "/casos/ferre-laser/",
       "/contacto/",
       "#indice-casos",
       "/servicios/apps-empresariales/",
       "/assets/work/chatarreria-bascula.jpg",
+      "/casos/asoerc/",
       "/contacto/",
       "#indice-casos",
       "/servicios/apps-empresariales/",
       "/assets/work/laser-inventario-peso.jpg",
+      "/casos/jd-metales/",
       "/contacto/",
       "#indice-casos",
       "/servicios/apps-empresariales/",
@@ -165,7 +169,7 @@
       "/servicios/whatsapp-automatico/",
       "/contacto/"
     ],
-    "main_text_sha256": "410c02fa9ad626a1ec160b4e6aba6d48557797efde0f8494fb11d34624478ee0"
+    "main_text_sha256": "6ee6029ad362af7e8b480b515cdfbefe321bba4dd42725184e11ed17d6b189a7"
   },
   "/contacto/": {
     "main_links": [

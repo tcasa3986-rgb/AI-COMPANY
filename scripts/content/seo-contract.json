@@ -64,9 +64,10 @@
       "/",
       "/contacto/",
       "/assets/work/maderas-inventario.jpg",
+      "/casos/maderas-montoya/",
       "/contacto/"
     ],
-    "main_text_sha256": "683fdc6fc8399055179a291cd21bd4296ef9d686927e087cce7748a8394dc86b"
+    "main_text_sha256": "1e30646a4020e539ee1bec2eea8f0bc4c600114581c1366e56b987e03a04f4ab"
   },
   "/sistemas/para-corte-laser/": {
     "title": "Software para corte láser e inventario | AI Company CO",
@@ -79,10 +80,12 @@
       "/",
       "/contacto/",
       "/assets/work/ferre-inventario-retales.jpg",
+      "/casos/ferre-laser/",
       "/assets/work/laser-inventario-peso.jpg",
+      "/casos/jd-metales/",
       "/contacto/"
     ],
-    "main_text_sha256": "fc42869911f9864b786f519e55736dd3ef42acd17514d470ba3b70601667be1c"
+    "main_text_sha256": "028cecd86285fb2252315ba9aa4b1de39b89b4482cc47e1c958a518cf01e27f6"
   },
   "/sistemas/para-ferreterias/": {
     "title": "Software para ferreterías y materiales | AI Company CO",
@@ -109,9 +112,10 @@
       "/",
       "/contacto/",
       "/assets/work/chatarreria-bascula.jpg",
+      "/casos/asoerc/",
       "/contacto/"
     ],
-    "main_text_sha256": "7b87a873c0d94b8a456ba85c2d527cca7f46d39a1caf9bce525268af58553884"
+    "main_text_sha256": "63119681b15a5c22928fd22a2b560a17fbf92c342d7640a8c5e707b9599c742f"
   },
   "/sistemas/para-canchas-sinteticas/": {
     "title": "Software para canchas sintéticas | CanchaLibre",
@@ -399,20 +403,57 @@
     "robots": "index,follow,max-image-preview:large",
     "noindex": false,
     "main_links": [
+      "/servicios/",
+      "/servicios/apps-empresariales/",
+      "/automatizacion-de-procesos-empresariales/",
+      "/servicios/whatsapp-automatico/",
+      "/servicios/chatbot-ia/",
+      "/servicios/asistente-ia/",
+      "/servicios/paginas-web/",
+      "/servicios/marketing-digital/",
+      "/soluciones/#integraciones",
       "/",
+      "/contacto/",
+      "/casos/",
+      "#sistemas-a-medida",
+      "#automatizacion",
+      "#paginas-web",
+      "#productos-propios",
+      "/servicios/",
+      "#maderas-montoya",
+      "#ferre-laser",
+      "#asoerc",
+      "#laser-ejecutivo",
       "/assets/work/maderas-inventario.jpg",
-      "/sistemas/para-depositos-de-madera/",
+      "/casos/maderas-montoya/",
+      "/contacto/",
+      "#indice-casos",
+      "/servicios/apps-empresariales/",
       "/assets/work/ferre-inventario-retales.jpg",
-      "/sistemas/para-corte-laser/",
+      "/casos/ferre-laser/",
+      "/contacto/",
+      "#indice-casos",
+      "/servicios/apps-empresariales/",
+      "/assets/work/chatarreria-bascula.jpg",
+      "/casos/asoerc/",
+      "/contacto/",
+      "#indice-casos",
+      "/servicios/apps-empresariales/",
       "/assets/work/laser-inventario-peso.jpg",
-      "/sistemas/para-corte-laser/",
-      "/assets/work/asoerc-materiales.jpg",
-      "/sistemas/para-reciclaje/",
+      "/casos/jd-metales/",
+      "/contacto/",
+      "#indice-casos",
+      "/servicios/apps-empresariales/",
+      "/blog/reporte-de-produccion-por-telegram/",
+      "/automatizacion-de-procesos-empresariales/",
+      "https://maderasmontoyaa.com",
+      "/servicios/paginas-web/",
       "/sistemas/para-canchas-sinteticas/",
       "/sistemas/para-clubes-de-poker/",
+      "/servicios/whatsapp-automatico/",
       "/contacto/"
     ],
-    "main_text_sha256": "8634da5e60d8b6d3e97ef1c96b51acaa0ad6b2afc7bec1b43200d5234dd1a575"
+    "main_text_sha256": "6ee6029ad362af7e8b480b515cdfbefe321bba4dd42725184e11ed17d6b189a7"
   },
   "/precios/": {
     "title": "Implementación, soporte y precios | AI Company CO",
@@ -4050,5 +4091,85 @@
       "/contacto/"
     ],
     "main_text_sha256": "4b1e37628e2d55db7c903e623a56b6b3db0d2d4ca90d9287954ffbb8404136a1"
+  },
+  "/casos/asoerc/": {
+    "title": "Caso ASOERC: software para reciclaje con compras por pesaje y caja | AI Company CO",
+    "description": "Cómo ASOERC controla compras por pesaje, préstamos a recicladores, caja y nómina en dos bodegas con un sistema construido por AI Company CO.",
+    "h1": "Cómo ASOERC controla compras por pesaje, préstamos y caja en dos bodegas",
+    "canonical": "https://aicompanyco.com/casos/asoerc/",
+    "robots": "index,follow,max-image-preview:large",
+    "noindex": false,
+    "main_links": [
+      "/casos/",
+      "/contacto/",
+      "/casos/",
+      "/assets/work/asoerc-materiales.jpg",
+      "/casos/ferre-laser/",
+      "/casos/jd-metales/",
+      "/casos/maderas-montoya/",
+      "/sistemas/para-reciclaje/",
+      "/contacto/"
+    ],
+    "main_text_sha256": "4f7d2bfef3bb87757f8e0620f2c7253f643db3aff272cff07ff88de1be90bdd5"
+  },
+  "/casos/ferre-laser/": {
+    "title": "Caso Ferre Láser: inventario de láminas y retazos con lectura de planos DXF | AI Company CO",
+    "description": "Cómo un taller de corte láser conecta inventario de láminas y retazos, pedidos, caja y cartera, y encuentra dónde caben las piezas de cada plano DXF.",
+    "h1": "Cómo un taller de corte láser sabe qué lámina tiene y dónde caben las piezas de cada pedido",
+    "canonical": "https://aicompanyco.com/casos/ferre-laser/",
+    "robots": "index,follow,max-image-preview:large",
+    "noindex": false,
+    "main_links": [
+      "/casos/",
+      "/contacto/",
+      "/casos/",
+      "/assets/work/ferre-inventario-retales.jpg",
+      "/casos/asoerc/",
+      "/casos/jd-metales/",
+      "/casos/maderas-montoya/",
+      "/sistemas/para-corte-laser/",
+      "/contacto/"
+    ],
+    "main_text_sha256": "228de53a52de818ccd5f69338c796febed833ae08e0a27def9f10b1e2cbea517"
+  },
+  "/casos/jd-metales/": {
+    "title": "Caso JD Metales: cotizador e inventario por peso para metalmecánica | AI Company CO",
+    "description": "Cómo una empresa de metales cotiza y controla su material por peso y calibre, con conversión de medidas a peso y margen, sobre un sistema ya probado.",
+    "h1": "Cómo una empresa de metales cotiza y controla su material por peso",
+    "canonical": "https://aicompanyco.com/casos/jd-metales/",
+    "robots": "index,follow,max-image-preview:large",
+    "noindex": false,
+    "main_links": [
+      "/casos/",
+      "/contacto/",
+      "/casos/",
+      "/assets/work/laser-inventario-peso.jpg",
+      "/casos/asoerc/",
+      "/casos/ferre-laser/",
+      "/casos/maderas-montoya/",
+      "/sistemas/para-corte-laser/",
+      "/contacto/"
+    ],
+    "main_text_sha256": "9f4d603d02ecbf88b9fa9e446c3083b8abec3dbe4685d95b318dd6fbae33cf99"
+  },
+  "/casos/maderas-montoya/": {
+    "title": "Caso Maderas Montoya: producción, pagos por tarea y cartera para madera | AI Company CO",
+    "description": "Cómo un depósito de madera registra la producción de cada persona, paga por tarea y lleva cartera y costos por sede con un sistema a medida.",
+    "h1": "Cómo un depósito de madera registra la producción, paga por tarea y lleva la cartera",
+    "canonical": "https://aicompanyco.com/casos/maderas-montoya/",
+    "robots": "index,follow,max-image-preview:large",
+    "noindex": false,
+    "main_links": [
+      "/casos/",
+      "/contacto/",
+      "/casos/",
+      "/assets/work/maderas-produccion.jpg",
+      "/casos/asoerc/",
+      "/casos/ferre-laser/",
+      "/casos/jd-metales/",
+      "/sistemas/para-depositos-de-madera/",
+      "/contacto/"
+    ],
+    "main_text_sha256": "0d1e1ab46fbc9e155a00ba285e617f3011ab2f7592e14bd4e972cecfd3b7e258"
   }
 }
