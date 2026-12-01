@@ -25,8 +25,8 @@
     "description": "Controla inventario, producción, cartera y nómina con un sistema adaptado a las medidas y procesos de tu depósito de madera.",
     "noindex": false,
     "file": "sistemas/para-depositos-de-madera/index.html",
-    "hash": "3be85ef002ea2428d29e579c11bd868ddf408798ec539a3239e2ae2373be5fb6",
-    "contentHash": "e1b5d89ba06cac8e72a80de46d516fa32d12125147e5671a39875048ada2f9c9",
+    "hash": "be97aec5220b8da299119ddfb1712e7f9f01c16c7889d0fabb7f2a57be5cb862",
+    "contentHash": "74d24b5b1e43b55c41a10ce1e31282a8804625af66559bc2c9e4b42358bcc06a",
     "lastmod": "2026-12-01"
   },
   {
@@ -35,8 +35,8 @@
     "description": "Software para talleres de corte láser: inventario por peso, pedidos, producción, cotización y cartera según tu operación.",
     "noindex": false,
     "file": "sistemas/para-corte-laser/index.html",
-    "hash": "337a3bcb476d3f3a57809ea1d7ee9f1d92a0289036a9046b432be557d3d907bd",
-    "contentHash": "4e1355261f0d9642f93ed6f65dea02a9e367c1f6ef0fb8e3c677075d65322a1f",
+    "hash": "4e0032cdce03c5dded066b6370c130ddbff5319512bb07ef43b0968deae04aec",
+    "contentHash": "3b366de4367c07e0541eb402a239f597ba2ed43417ad1beb1c0aab6952b606fa",
     "lastmod": "2026-12-01"
   },
   {
@@ -55,8 +55,8 @@
     "description": "Sistema para recicladoras: compras por material, pesaje, liquidación, bodegas, ventas y caja con una operación organizada.",
     "noindex": false,
     "file": "sistemas/para-reciclaje/index.html",
-    "hash": "f4f35dbba18098695dfb97f1cd5a65b032b7de483bed07da5087c520e5460ee7",
-    "contentHash": "802194e915dab5c3fa1104932b995e7cc5e23af9ed03bcd5a71df596412495e0",
+    "hash": "cf6dcd486b3b07c6cf1e5d8fa16ad155b03f238586db0efec94c76008288b9bb",
+    "contentHash": "0c9d1b7f928dc22d06e77052dd5d9eb46937c2265ff96b3e52e0fefb335f3b0b",
     "lastmod": "2026-12-01"
   },
   {
@@ -95,7 +95,7 @@
     "description": "Aplicaciones web a la medida para controlar inventario, pedidos, cartera y producción, con accesos por rol y uso desde el celular. Con casos reales.",
     "noindex": false,
     "file": "servicios/apps-empresariales/index.html",
-    "hash": "eb47e50ba965d6fbdf3b4cba831012d6577c1e6efcb6f19305bd505e8ff39112",
+    "hash": "df44ca5b22e5102a037c810d36f7b80b69d98bb6ac7d475f6b8dac193ca3d7ae",
     "contentHash": "bcf0747b889e40421564b1b9f858c21e316cc88078258b738948f40ddbcbb48b",
     "lastmod": "2026-11-16"
   },
@@ -175,8 +175,8 @@
     "description": "Conoce el trabajo de AI Company CO con Maderas Montoya, Ferre Láser, Láser Ejecutivo y ASOERC: software adaptado a procesos reales.",
     "noindex": false,
     "file": "casos/index.html",
-    "hash": "ad9306d5ef14d345c9620a5fd593850a2e6b2d38eab6320c16bbcb5620e0585a",
-    "contentHash": "9650c4f31e8ee2e3c83120193f51ce930ff788271ea72fd3f258fb96e0650a1e",
+    "hash": "505ddbd382b4e35c0a087aba986866a4052070131393b103eaeb8ea5de54acee",
+    "contentHash": "e762d2410197ebd11d617e3747a89873875a6b9522abd108b7d716485d0f3b43",
     "lastmod": "2026-12-01"
   },
   {
