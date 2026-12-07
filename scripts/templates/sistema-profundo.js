@@ -22,10 +22,10 @@ function render(d,casos){
  if(!d)return '';
  const escenas=sec(`<span class="eyebrow">${esc(d.kicker)}</span><h2>${esc(d.titulo)}</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:32px">${d.escenas.map(([q,a])=>`<div style="padding:26px;border:1px solid #e6e6ef;border-radius:18px;background:#fff"><h3 style="font-size:19px;margin:0 0 10px">${esc(q)}</h3><p style="margin:0">${esc(a)}</p></div>`).join('')}</div>`,'white');
  let ref='';
- if(d.referencia){const r=d.referencia;ref=sec(`<span class="eyebrow">${esc(r.kicker)}</span><h2>${esc(r.titulo)}</h2><p style="margin-top:20px;max-width:760px">${esc(r.intro)}</p>${r.tabla?tablaPeso(r.tabla):''}${r.tablaFija?tablaFija(r.tablaFija):''}<p style="font-size:13px;max-width:760px">${esc(r.nota)}</p>`);}
+ if(d.referencia){const r=d.referencia;ref=sec(`<span class="eyebrow">${esc(r.kicker)}</span><h2>${esc(r.titulo)}</h2><p style="margin-top:20px;max-width:760px">${esc(r.intro)}</p>${r.tabla?tablaPeso(r.tabla):''}${r.tablaFija?tablaFija(r.tablaFija):''}<p style="font-size:13px;max-width:760px">${esc(r.nota)}</p>${r.enlace?`<p><a class="text-link" href="${esc(r.enlace[1])}">${esc(r.enlace[0])}</a></p>`:''}`);}
  const lista=(d.casos||[]).map(s=>casos.find(c=>c.slug===s)).filter(Boolean);
  const cas=lista.length?sec(`<span class="eyebrow">Casos de este sector</span><h2>Así quedó en una operación real</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:28px">${lista.map(c=>`<a href="/casos/${c.slug}/" style="display:block;padding:26px;border:1px solid #e6e6ef;border-radius:18px;background:#fff;text-decoration:none;color:inherit"><span class="eyebrow">${esc(c.kicker)}</span><h3 style="margin:8px 0 10px">${esc(c.cliente)}</h3><p style="margin:0 0 12px">${esc(c.resumen)}</p><strong style="color:#4C168E">Leer el caso completo →</strong></a>`).join('')}</div>`,'white'):'';
  const pre=sec(`<span class="eyebrow">Preguntas frecuentes</span><h2>Lo que suelen preguntar los dueños</h2>${faq(d.faq.map(([q,a])=>[esc(q),esc(a)]))}`);
  return escenas+ref+cas+pre;
 }
-module.exports={render};
+module.exports={render,tablaPeso,tablaFija};

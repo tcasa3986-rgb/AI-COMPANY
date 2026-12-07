@@ -3,12 +3,30 @@
     "kicker": "Del taller a la pantalla",
     "titulo": "Las preguntas de todos los días, con respuesta en el sistema",
     "escenas": [
-      ["¿En qué lámina o retazo cabe este pedido?", "El sistema lee el plano DXF, reconoce las piezas, sus medidas y los agujeros, y propone dónde caben todas, usando primero los retazos. El operario confirma y la pieza queda reservada."],
-      ["¿Cuánto sobró?", "Al terminar el corte, el sistema calcula el sobrante y el operario lo confirma: nada útil, un pedazo rectangular o uno irregular que se pesa. Lo que sobra vuelve al inventario con su costo."],
-      ["¿Cuánto pesa y cuánto cuesta este trabajo?", "Con las medidas, el sistema calcula el peso según el material y el espesor, toma el costo real del inventario y aplica el margen que quieras. Así sale la cotización."],
-      ["¿Qué me debe cada cliente?", "Cada pedido guarda sus abonos. El sistema muestra el saldo y el estado de cuenta de cada cliente."],
-      ["¿Quién puede ver los precios?", "Cada rol ve lo que necesita. El operario trabaja con material, medidas y pesos, sin ver precios."],
-      ["¿Lámina o kilos?", "El inventario se puede llevar por lámina o por peso, según cómo compres y vendas el material."]
+      [
+        "¿En qué lámina o retazo cabe este pedido?",
+        "El sistema lee el plano DXF, reconoce las piezas, sus medidas y los agujeros, y propone dónde caben todas, usando primero los retazos. El operario confirma y la pieza queda reservada."
+      ],
+      [
+        "¿Cuánto sobró?",
+        "Al terminar el corte, el sistema calcula el sobrante y el operario lo confirma: nada útil, un pedazo rectangular o uno irregular que se pesa. Lo que sobra vuelve al inventario con su costo."
+      ],
+      [
+        "¿Cuánto pesa y cuánto cuesta este trabajo?",
+        "Con las medidas, el sistema calcula el peso según el material y el espesor, toma el costo real del inventario y aplica el margen que quieras. Así sale la cotización."
+      ],
+      [
+        "¿Qué me debe cada cliente?",
+        "Cada pedido guarda sus abonos. El sistema muestra el saldo y el estado de cuenta de cada cliente."
+      ],
+      [
+        "¿Quién puede ver los precios?",
+        "Cada rol ve lo que necesita. El operario trabaja con material, medidas y pesos, sin ver precios."
+      ],
+      [
+        "¿Lámina o kilos?",
+        "El inventario se puede llevar por lámina o por peso, según cómo compres y vendas el material."
+      ]
     ],
     "referencia": {
       "kicker": "Una cuenta que conviene saber",
@@ -19,68 +37,240 @@
         "ancho": 1.22,
         "alto": 2.44,
         "k": 7.85,
-        "filas": [["Calibre 18", 1.2], ["Calibre 16", 1.5], ["Calibre 14", 2], ["Calibre 12", 2.5], ["Calibre 11 (1/8\")", 3], ["Calibre 10", 3.42], ["3/16\"", 4.5], ["1/4\"", 6], ["3/8\"", 9], ["1/2\"", 12]]
+        "filas": [
+          [
+            "Calibre 18",
+            1.2
+          ],
+          [
+            "Calibre 16",
+            1.5
+          ],
+          [
+            "Calibre 14",
+            2
+          ],
+          [
+            "Calibre 12",
+            2.5
+          ],
+          [
+            "Calibre 11 (1/8\")",
+            3
+          ],
+          [
+            "Calibre 10",
+            3.42
+          ],
+          [
+            "3/16\"",
+            4.5
+          ],
+          [
+            "1/4\"",
+            6
+          ],
+          [
+            "3/8\"",
+            9
+          ],
+          [
+            "1/2\"",
+            12
+          ]
+        ]
       },
-      "nota": "Valores teóricos. El espesor de cada calibre cambia entre fabricantes y tablas; en nuestros sistemas usamos la tabla del propio taller para que el cálculo coincida con su material. Confirma el espesor real con tu proveedor."
+      "nota": "Valores teóricos. El espesor de cada calibre cambia entre fabricantes y tablas; en nuestros sistemas usamos la tabla del propio taller para que el cálculo coincida con su material. Confirma el espesor real con tu proveedor.",
+      "enlace": [
+        "Calcúlalo con tus medidas: calculadora gratuita de peso de lámina →",
+        "/herramientas/calculadora-peso-lamina/"
+      ]
     },
     "faq": [
-      ["¿Qué formato de plano lee?", "Archivos DXF. Si el plano es muy grande, la lectura es aproximada y el sistema lo avisa."],
-      ["¿El operario ve los precios?", "No. El operario trabaja con material, medidas y pesos."],
-      ["¿Se conecta con Siigo?", "Según el alcance acordado. En el caso de JD Metales se conectó para la facturación electrónica."],
-      ["¿Se adapta a mi taller?", "Las funciones base se repiten entre talleres; lo que cambia son los materiales, los permisos, las personas y la forma de trabajar de cada empresa, y eso se adapta."],
-      ["¿Puedo ver una demostración?", "Sí. Escríbenos y te la mostramos con datos de ejemplo. La conversación y la propuesta no tienen costo."]
+      [
+        "¿Qué formato de plano lee?",
+        "Archivos DXF. Si el plano es muy grande, la lectura es aproximada y el sistema lo avisa."
+      ],
+      [
+        "¿El operario ve los precios?",
+        "No. El operario trabaja con material, medidas y pesos."
+      ],
+      [
+        "¿Se conecta con Siigo?",
+        "Según el alcance acordado. En el caso de JD Metales se conectó para la facturación electrónica."
+      ],
+      [
+        "¿Se adapta a mi taller?",
+        "Las funciones base se repiten entre talleres; lo que cambia son los materiales, los permisos, las personas y la forma de trabajar de cada empresa, y eso se adapta."
+      ],
+      [
+        "¿Puedo ver una demostración?",
+        "Sí. Escríbenos y te la mostramos con datos de ejemplo. La conversación y la propuesta no tienen costo."
+      ]
     ],
-    "casos": ["ferre-laser", "jd-metales"]
+    "casos": [
+      "ferre-laser",
+      "jd-metales"
+    ]
   },
   "para-reciclaje": {
     "kicker": "De la báscula a la caja",
     "titulo": "Lo que pasa cuando llega un reciclador con su carga",
     "escenas": [
-      ["Llegó un reciclador con su material", "Se elige al reciclador, se agregan los materiales con sus kilos y el sistema aplica el precio de cada material, o el precio especial de ese reciclador, y calcula el total."],
-      ["¿Tiene un préstamo pendiente?", "Al cerrar la compra, el sistema descuenta solo lo que falta por pagar, respetando los abonos que ya hizo, y deja el pago neto."],
-      ["¿Cuánta plata hay en la caja de esta bodega?", "Cada bodega tiene su caja diaria, con base de apertura, ingresos, egresos y cierre. Cada compra y cada venta entran a la caja que corresponde."],
-      ["¿Qué ve cada persona?", "Cada usuario ve solo su bodega. El administrador ve todas con un selector."],
-      ["¿Qué llevó el camión?", "La remisión guarda la foto, el conductor y el total de kilos. Los empaques llevan lo entregado y lo devuelto, y cada vehículo registra sus gastos."],
-      ["¿Y el personal?", "La nómina quincenal calcula el sueldo fijo del periodo, los días no laborados y los préstamos."],
-      ["¿Y los clientes que piden un certificado?", "El sistema genera certificados de reciclaje por cliente y por mes."]
+      [
+        "Llegó un reciclador con su material",
+        "Se elige al reciclador, se agregan los materiales con sus kilos y el sistema aplica el precio de cada material, o el precio especial de ese reciclador, y calcula el total."
+      ],
+      [
+        "¿Tiene un préstamo pendiente?",
+        "Al cerrar la compra, el sistema descuenta solo lo que falta por pagar, respetando los abonos que ya hizo, y deja el pago neto."
+      ],
+      [
+        "¿Cuánta plata hay en la caja de esta bodega?",
+        "Cada bodega tiene su caja diaria, con base de apertura, ingresos, egresos y cierre. Cada compra y cada venta entran a la caja que corresponde."
+      ],
+      [
+        "¿Qué ve cada persona?",
+        "Cada usuario ve solo su bodega. El administrador ve todas con un selector."
+      ],
+      [
+        "¿Qué llevó el camión?",
+        "La remisión guarda la foto, el conductor y el total de kilos. Los empaques llevan lo entregado y lo devuelto, y cada vehículo registra sus gastos."
+      ],
+      [
+        "¿Y el personal?",
+        "La nómina quincenal calcula el sueldo fijo del periodo, los días no laborados y los préstamos."
+      ],
+      [
+        "¿Y los clientes que piden un certificado?",
+        "El sistema genera certificados de reciclaje por cliente y por mes."
+      ]
     ],
     "referencia": {
       "kicker": "Un ejemplo con números de demostración",
       "titulo": "Cómo se liquida una compra",
       "intro": "Un reciclador trae 120 kg de cartón limpio y 80 kg de chatarra ferrosa. Tiene un préstamo de $50.000 del que ya abonó $20.000. Así queda la liquidación:",
       "tablaFija": {
-        "cabecera": ["Concepto", "Kilos", "Precio por kilo", "Valor"],
-        "filas": [["Cartón limpio", "120", "$400", "$48.000"], ["Chatarra ferrosa", "80", "$900", "$72.000"], ["Total de la compra", "", "", "$120.000"], ["Descuento del préstamo (saldo: $50.000 − $20.000 abonados)", "", "", "− $30.000"], ["Pago neto al reciclador", "", "", "$90.000"]],
-        "resaltar": [2, 4]
+        "cabecera": [
+          "Concepto",
+          "Kilos",
+          "Precio por kilo",
+          "Valor"
+        ],
+        "filas": [
+          [
+            "Cartón limpio",
+            "120",
+            "$400",
+            "$48.000"
+          ],
+          [
+            "Chatarra ferrosa",
+            "80",
+            "$900",
+            "$72.000"
+          ],
+          [
+            "Total de la compra",
+            "",
+            "",
+            "$120.000"
+          ],
+          [
+            "Descuento del préstamo (saldo: $50.000 − $20.000 abonados)",
+            "",
+            "",
+            "− $30.000"
+          ],
+          [
+            "Pago neto al reciclador",
+            "",
+            "",
+            "$90.000"
+          ]
+        ],
+        "resaltar": [
+          2,
+          4
+        ]
       },
       "nota": "Números de ejemplo para explicar el cálculo; no son de ningún cliente. Los precios de cada material y los de cada reciclador se configuran."
     },
     "faq": [
-      ["¿Sirve si solo tengo una bodega?", "Sí. Está pensado para varias, pero funciona igual con una."],
-      ["¿Puedo cambiar los materiales y los precios?", "Sí. El catálogo, las familias y los precios se configuran según tu operación."],
-      ["¿Se conecta con mi báscula?", "Depende del modelo de báscula. Lo revisamos en la propuesta."],
-      ["¿Se adapta a mi negocio?", "Las funciones base se repiten entre negocios parecidos; lo que cambia son los materiales, los permisos, las personas y la forma de trabajar de cada empresa, y eso se adapta."],
-      ["¿Puedo ver una demostración?", "Sí. Escríbenos y te la mostramos con datos de ejemplo. La conversación y la propuesta no tienen costo."]
+      [
+        "¿Sirve si solo tengo una bodega?",
+        "Sí. Está pensado para varias, pero funciona igual con una."
+      ],
+      [
+        "¿Puedo cambiar los materiales y los precios?",
+        "Sí. El catálogo, las familias y los precios se configuran según tu operación."
+      ],
+      [
+        "¿Se conecta con mi báscula?",
+        "Depende del modelo de báscula. Lo revisamos en la propuesta."
+      ],
+      [
+        "¿Se adapta a mi negocio?",
+        "Las funciones base se repiten entre negocios parecidos; lo que cambia son los materiales, los permisos, las personas y la forma de trabajar de cada empresa, y eso se adapta."
+      ],
+      [
+        "¿Puedo ver una demostración?",
+        "Sí. Escríbenos y te la mostramos con datos de ejemplo. La conversación y la propuesta no tienen costo."
+      ]
     ],
-    "casos": ["asoerc"]
+    "casos": [
+      "asoerc"
+    ]
   },
   "para-depositos-de-madera": {
     "kicker": "De la planta a la nómina",
     "titulo": "Las preguntas de un depósito de madera, con respuesta en el sistema",
     "escenas": [
-      ["¿Cuánto produjo cada persona hoy?", "Se registra el día por empleado y tarea. El total del día queda fijo: si se registra dos veces, reemplaza y no se suma."],
-      ["¿Cuánto se le debe a cada uno?", "La nómina por producción calcula el pago por tarea, descuenta préstamos y entrega un comprobante en PDF que puede salir por WhatsApp."],
-      ["¿Cuánto me debe este cliente?", "Las ventas a crédito quedan en la cartera con sus abonos. El sistema reconoce nombres parecidos para no partir la deuda de un mismo cliente."],
-      ["¿Y el trabajo dentro de las sedes de mis clientes?", "Cada sede es un centro de costos, con remisiones y reportes de los operarios que se cruzan con la remisión de la empresa."],
-      ["¿Qué hay en la bodega?", "El inventario guarda existencias y movimientos, con conversión de medidas según el material."],
-      ["¿Se puede manejar desde el celular?", "Sí: por mensaje de Telegram, por la app para Android y con la factura que sale por WhatsApp al vender."]
+      [
+        "¿Cuánto produjo cada persona hoy?",
+        "Se registra el día por empleado y tarea. El total del día queda fijo: si se registra dos veces, reemplaza y no se suma."
+      ],
+      [
+        "¿Cuánto se le debe a cada uno?",
+        "La nómina por producción calcula el pago por tarea, descuenta préstamos y entrega un comprobante en PDF que puede salir por WhatsApp."
+      ],
+      [
+        "¿Cuánto me debe este cliente?",
+        "Las ventas a crédito quedan en la cartera con sus abonos. El sistema reconoce nombres parecidos para no partir la deuda de un mismo cliente."
+      ],
+      [
+        "¿Y el trabajo dentro de las sedes de mis clientes?",
+        "Cada sede es un centro de costos, con remisiones y reportes de los operarios que se cruzan con la remisión de la empresa."
+      ],
+      [
+        "¿Qué hay en la bodega?",
+        "El inventario guarda existencias y movimientos, con conversión de medidas según el material."
+      ],
+      [
+        "¿Se puede manejar desde el celular?",
+        "Sí: por mensaje de Telegram, por la app para Android y con la factura que sale por WhatsApp al vender."
+      ]
     ],
     "faq": [
-      ["¿Sirve para otro depósito o taller?", "Sí. Las tareas, los precios, los empleados y las sedes se configuran según cada negocio."],
-      ["¿Mis operarios necesitan computador?", "No. Pueden reportar desde el celular o por mensaje."],
-      ["¿Se adapta a mi negocio?", "Las funciones base se repiten entre negocios parecidos; lo que cambia son las tareas, los permisos, las personas y la forma de trabajar de cada empresa, y eso se adapta."],
-      ["¿Puedo ver una demostración?", "Sí. Escríbenos y te la mostramos con datos de ejemplo. La conversación y la propuesta no tienen costo."]
+      [
+        "¿Sirve para otro depósito o taller?",
+        "Sí. Las tareas, los precios, los empleados y las sedes se configuran según cada negocio."
+      ],
+      [
+        "¿Mis operarios necesitan computador?",
+        "No. Pueden reportar desde el celular o por mensaje."
+      ],
+      [
+        "¿Se adapta a mi negocio?",
+        "Las funciones base se repiten entre negocios parecidos; lo que cambia son las tareas, los permisos, las personas y la forma de trabajar de cada empresa, y eso se adapta."
+      ],
+      [
+        "¿Puedo ver una demostración?",
+        "Sí. Escríbenos y te la mostramos con datos de ejemplo. La conversación y la propuesta no tienen costo."
+      ]
     ],
-    "casos": ["maderas-montoya"]
+    "casos": [
+      "maderas-montoya"
+    ]
   }
 }

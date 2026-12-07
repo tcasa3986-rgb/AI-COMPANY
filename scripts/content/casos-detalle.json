@@ -14,14 +14,38 @@
       "Descontar los préstamos de los recicladores sin errores, respetando los abonos que ya hicieron."
     ],
     "construimos": [
-      ["Compras por pesaje", "Catálogo de materiales por familia (metales, plásticos, papel y cartón, vidrio, electrónicos y varios), con precio por material y precios especiales por reciclador."],
-      ["Préstamos y abonos", "Préstamos a recicladores y a empleados. Al cerrar una compra, el sistema descuenta solo lo que falta por pagar y deja el rastro de cada abono."],
-      ["Ventas a clientes", "Precio por cliente y por sede, y certificados de reciclaje por cliente y por mes."],
-      ["Caja diaria por bodega", "Apertura con base, ingresos y egresos de cada bodega, y cierre del día."],
-      ["Remisiones, empaques y vehículos", "Remisiones con foto, control de lo entregado y devuelto en empaques, y gastos de cada vehículo."],
-      ["Nómina quincenal", "Sueldo fijo por periodo, descuento de días no laborados y de préstamos."],
-      ["Permisos por rol y bodega", "Cada persona ve solo su bodega. El administrador ve todas con un selector."],
-      ["Asistente por Telegram y respaldo diario", "Consultas y registros por mensaje, y una copia de seguridad automática todos los días."]
+      [
+        "Compras por pesaje",
+        "Catálogo de materiales por familia (metales, plásticos, papel y cartón, vidrio, electrónicos y varios), con precio por material y precios especiales por reciclador."
+      ],
+      [
+        "Préstamos y abonos",
+        "Préstamos a recicladores y a empleados. Al cerrar una compra, el sistema descuenta solo lo que falta por pagar y deja el rastro de cada abono."
+      ],
+      [
+        "Ventas a clientes",
+        "Precio por cliente y por sede, y certificados de reciclaje por cliente y por mes."
+      ],
+      [
+        "Caja diaria por bodega",
+        "Apertura con base, ingresos y egresos de cada bodega, y cierre del día."
+      ],
+      [
+        "Remisiones, empaques y vehículos",
+        "Remisiones con foto, control de lo entregado y devuelto en empaques, y gastos de cada vehículo."
+      ],
+      [
+        "Nómina quincenal",
+        "Sueldo fijo por periodo, descuento de días no laborados y de préstamos."
+      ],
+      [
+        "Permisos por rol y bodega",
+        "Cada persona ve solo su bodega. El administrador ve todas con un selector."
+      ],
+      [
+        "Asistente por Telegram y respaldo diario",
+        "Consultas y registros por mensaje, y una copia de seguridad automática todos los días."
+      ]
     ],
     "dia": "El operador elige al reciclador y agrega los materiales con sus kilos. El sistema calcula el total, descuenta el préstamo pendiente y deja el pago neto. Ese movimiento entra a la caja de esa bodega. Al final del día, la caja se cierra con lo que entró y lo que salió.",
     "imagen": {
@@ -32,12 +56,29 @@
       "caption": "Materiales: catálogo por familia y precio de compra por kilo. Interfaz real con datos de demostración."
     },
     "faq": [
-      ["¿Sirve si solo tengo una bodega?", "Sí. El sistema está pensado para varias bodegas, pero funciona igual con una."],
-      ["¿Puedo cambiar los materiales y los precios?", "Sí. El catálogo, las familias y los precios se configuran según tu operación."],
-      ["¿Se adapta a mi negocio?", "Las funciones base se repiten entre negocios parecidos; lo que cambia es el personal, los permisos, los materiales y la forma de trabajar de cada empresa, y eso se adapta."],
-      ["¿Puedo ver una demostración?", "Sí. Escríbenos y te la mostramos con datos de ejemplo."]
+      [
+        "¿Sirve si solo tengo una bodega?",
+        "Sí. El sistema está pensado para varias bodegas, pero funciona igual con una."
+      ],
+      [
+        "¿Puedo cambiar los materiales y los precios?",
+        "Sí. El catálogo, las familias y los precios se configuran según tu operación."
+      ],
+      [
+        "¿Se adapta a mi negocio?",
+        "Las funciones base se repiten entre negocios parecidos; lo que cambia es el personal, los permisos, los materiales y la forma de trabajar de cada empresa, y eso se adapta."
+      ],
+      [
+        "¿Puedo ver una demostración?",
+        "Sí. Escríbenos y te la mostramos con datos de ejemplo."
+      ]
     ],
-    "sector": ["/sistemas/para-reciclaje/", "Ver el sistema para recicladoras y chatarrerías"]
+    "sector": [
+      "/sistemas/para-reciclaje/",
+      "Ver el sistema para recicladoras y chatarrerías"
+    ],
+    "publicado": "2026-12-01",
+    "modificado": "2026-12-01"
   },
   {
     "slug": "ferre-laser",
@@ -54,14 +95,38 @@
       "Que quien corta sepa qué material usar sin ver precios ni datos que no le corresponden."
     ],
     "construimos": [
-      ["Inventario de láminas y retazos", "Cada pieza con su código. Un retazo vale su peso por el costo por kilo de su lámina, y si el pedazo es muy pequeño pasa a chatarra por kilos."],
-      ["Lectura del plano DXF", "El sistema reconoce piezas, medidas y agujeros del plano y propone dónde caben, usando primero los retazos. El operario confirma y la pieza queda reservada."],
-      ["Sobrante al terminar el corte", "El sistema calcula lo que sobró y el operario lo confirma: nada útil, un pedazo rectangular o uno irregular que se pesa."],
-      ["Pedidos y cotizaciones", "Servicios con material y calibre, abonos y seguimiento de cada pedido."],
-      ["Caja, bancos y cartera", "Ingresos y egresos por medio de pago, saldos por cliente y estado de cuenta."],
-      ["Nómina y contabilidad", "Registros conectados con la caja y con los pedidos."],
-      ["Roles claros", "El operario nunca ve precios. Cada rol ve lo que necesita para su trabajo."],
-      ["App para el celular y asistente", "Consulta desde el celular y un asistente que responde con los manuales del propio sistema."]
+      [
+        "Inventario de láminas y retazos",
+        "Cada pieza con su código. Un retazo vale su peso por el costo por kilo de su lámina, y si el pedazo es muy pequeño pasa a chatarra por kilos."
+      ],
+      [
+        "Lectura del plano DXF",
+        "El sistema reconoce piezas, medidas y agujeros del plano y propone dónde caben, usando primero los retazos. El operario confirma y la pieza queda reservada."
+      ],
+      [
+        "Sobrante al terminar el corte",
+        "El sistema calcula lo que sobró y el operario lo confirma: nada útil, un pedazo rectangular o uno irregular que se pesa."
+      ],
+      [
+        "Pedidos y cotizaciones",
+        "Servicios con material y calibre, abonos y seguimiento de cada pedido."
+      ],
+      [
+        "Caja, bancos y cartera",
+        "Ingresos y egresos por medio de pago, saldos por cliente y estado de cuenta."
+      ],
+      [
+        "Nómina y contabilidad",
+        "Registros conectados con la caja y con los pedidos."
+      ],
+      [
+        "Roles claros",
+        "El operario nunca ve precios. Cada rol ve lo que necesita para su trabajo."
+      ],
+      [
+        "App para el celular y asistente",
+        "Consulta desde el celular y un asistente que responde con los manuales del propio sistema."
+      ]
     ],
     "dia": "Entra el pedido con su plano. En Producción, el operario ve dónde caben todas las piezas, reserva la lámina o el retazo, corta y confirma el sobrante, que vuelve al inventario con su costo.",
     "imagen": {
@@ -72,12 +137,29 @@
       "caption": "Inventario y retazos: láminas en existencia y piezas reutilizables diferenciadas por peso y material. Interfaz real con datos de demostración."
     },
     "faq": [
-      ["¿Funciona con cualquier plano?", "Lee archivos DXF. Si el plano es muy grande, la lectura es aproximada y el sistema lo avisa."],
-      ["¿El operario ve los precios?", "No. El operario trabaja con material, medidas y pesos, sin precios."],
-      ["¿Se puede usar en más de una empresa?", "Sí. Cada empresa tiene su propio sistema y su propia información."],
-      ["¿Puedo ver una demostración?", "Sí. Escríbenos y te la mostramos con datos de ejemplo."]
+      [
+        "¿Funciona con cualquier plano?",
+        "Lee archivos DXF. Si el plano es muy grande, la lectura es aproximada y el sistema lo avisa."
+      ],
+      [
+        "¿El operario ve los precios?",
+        "No. El operario trabaja con material, medidas y pesos, sin precios."
+      ],
+      [
+        "¿Se puede usar en más de una empresa?",
+        "Sí. Cada empresa tiene su propio sistema y su propia información."
+      ],
+      [
+        "¿Puedo ver una demostración?",
+        "Sí. Escríbenos y te la mostramos con datos de ejemplo."
+      ]
     ],
-    "sector": ["/sistemas/para-corte-laser/", "Ver el sistema para corte láser y metalmecánica"]
+    "sector": [
+      "/sistemas/para-corte-laser/",
+      "Ver el sistema para corte láser y metalmecánica"
+    ],
+    "publicado": "2026-12-01",
+    "modificado": "2026-12-01"
   },
   {
     "slug": "jd-metales",
@@ -94,13 +176,34 @@
       "Llevar pedidos y abonos sin perder el hilo."
     ],
     "construimos": [
-      ["Inventario por peso", "Material y calibre en kilos, con costo promedio, historial de movimientos y alertas de reorden."],
-      ["Conversión de medida a peso", "En cada línea del pedido; también se puede dar el peso directamente, de una báscula o de un retal."],
-      ["Cotizador con margen", "De las medidas al peso, al costo, al margen deseado o al precio por kilo, y de la cotización al pedido, que descuenta el material."],
-      ["Compras que alimentan el inventario", "Una compra con material, calibre, peso y costo entra directo al inventario por kilos."],
-      ["Caja con varias cuentas y cartera", "Cuentas bancarias reales, traslados, cartera de clientes y de proveedores con abonos."],
-      ["Asistente por Telegram", "Crea cotizaciones y las envía en PDF al chat, y entrega informes en Excel o PDF."],
-      ["Conexión con su software contable", "Para la facturación electrónica y la información contable."]
+      [
+        "Inventario por peso",
+        "Material y calibre en kilos, con costo promedio, historial de movimientos y alertas de reorden."
+      ],
+      [
+        "Conversión de medida a peso",
+        "En cada línea del pedido; también se puede dar el peso directamente, de una báscula o de un retal."
+      ],
+      [
+        "Cotizador con margen",
+        "De las medidas al peso, al costo, al margen deseado o al precio por kilo, y de la cotización al pedido, que descuenta el material."
+      ],
+      [
+        "Compras que alimentan el inventario",
+        "Una compra con material, calibre, peso y costo entra directo al inventario por kilos."
+      ],
+      [
+        "Caja con varias cuentas y cartera",
+        "Cuentas bancarias reales, traslados, cartera de clientes y de proveedores con abonos."
+      ],
+      [
+        "Asistente por Telegram",
+        "Crea cotizaciones y las envía en PDF al chat, y entrega informes en Excel o PDF."
+      ],
+      [
+        "Conexión con su software contable",
+        "Para la facturación electrónica y la información contable."
+      ]
     ],
     "dia": "Se reciben las medidas del cliente, el sistema calcula el peso y el costo con el inventario, se fija el margen y sale la cotización. Si el cliente aprueba, la cotización pasa a pedido y el material se descuenta del inventario por peso.",
     "base": "Este sistema se construyó sobre una base ya probada en corte láser, cambiando lo que este negocio necesitaba distinto: el inventario por peso en lugar de por lámina.",
@@ -112,12 +215,29 @@
       "caption": "Inventario por peso: stock en kilos por material y calibre, entradas y alertas de reorden. Interfaz real con datos de demostración."
     },
     "faq": [
-      ["¿Se puede cotizar por peso directo?", "Sí. Puedes dar el peso conocido en lugar de las medidas."],
-      ["¿Se conecta con mi software contable?", "Se evalúa según el que uses y lo que necesites conectar."],
-      ["¿Cuánto tarda adaptarlo a mi negocio?", "Depende de lo que cambie respecto a un sistema ya construido. Lo definimos en la propuesta, sin costo."],
-      ["¿Puedo ver una demostración?", "Sí. Escríbenos y te la mostramos con datos de ejemplo."]
+      [
+        "¿Se puede cotizar por peso directo?",
+        "Sí. Puedes dar el peso conocido en lugar de las medidas."
+      ],
+      [
+        "¿Se conecta con mi software contable?",
+        "Se evalúa según el que uses y lo que necesites conectar."
+      ],
+      [
+        "¿Cuánto tarda adaptarlo a mi negocio?",
+        "Depende de lo que cambie respecto a un sistema ya construido. Lo definimos en la propuesta, sin costo."
+      ],
+      [
+        "¿Puedo ver una demostración?",
+        "Sí. Escríbenos y te la mostramos con datos de ejemplo."
+      ]
     ],
-    "sector": ["/sistemas/para-corte-laser/", "Ver el sistema para corte láser y metalmecánica"]
+    "sector": [
+      "/sistemas/para-corte-laser/",
+      "Ver el sistema para corte láser y metalmecánica"
+    ],
+    "publicado": "2026-12-01",
+    "modificado": "2026-12-01"
   },
   {
     "slug": "maderas-montoya",
@@ -134,14 +254,38 @@
       "Que la cartera de los clientes no se pierda entre nombres escritos de distintas maneras."
     ],
     "construimos": [
-      ["Producción por persona y por tarea", "Registro del día por empleado y tarea, con planilla en PDF."],
-      ["Nómina por producción", "Comprobante de pago en PDF que se envía por WhatsApp, con descuento de préstamos."],
-      ["Centros de costos por sede", "Remisiones y reportes de los operarios que se cruzan con la remisión de la empresa, y costos e ingresos por sede."],
-      ["Clientes y cartera", "Ventas a crédito con abonos y reconocimiento de nombres parecidos para no partir la deuda de un mismo cliente."],
-      ["Factura por WhatsApp", "La factura sale al cliente en el momento de la venta."],
-      ["Inventario de materiales", "Existencias y movimientos conectados con la producción y las ventas."],
-      ["Asistente por Telegram", "Registrar producción, ventas, cobros y préstamos desde un mensaje, y recordatorios en el calendario."],
-      ["App para Android", "Acceso desde el celular con un widget y seguimiento de viajes del conductor."]
+      [
+        "Producción por persona y por tarea",
+        "Registro del día por empleado y tarea, con planilla en PDF."
+      ],
+      [
+        "Nómina por producción",
+        "Comprobante de pago en PDF que se envía por WhatsApp, con descuento de préstamos."
+      ],
+      [
+        "Centros de costos por sede",
+        "Remisiones y reportes de los operarios que se cruzan con la remisión de la empresa, y costos e ingresos por sede."
+      ],
+      [
+        "Clientes y cartera",
+        "Ventas a crédito con abonos y reconocimiento de nombres parecidos para no partir la deuda de un mismo cliente."
+      ],
+      [
+        "Factura por WhatsApp",
+        "La factura sale al cliente en el momento de la venta."
+      ],
+      [
+        "Inventario de materiales",
+        "Existencias y movimientos conectados con la producción y las ventas."
+      ],
+      [
+        "Asistente por Telegram",
+        "Registrar producción, ventas, cobros y préstamos desde un mensaje, y recordatorios en el calendario."
+      ],
+      [
+        "App para Android",
+        "Acceso desde el celular con un widget y seguimiento de viajes del conductor."
+      ]
     ],
     "dia": "Cada día se registra por mensaje o en pantalla lo que produjo cada persona. El sistema fija el total del día, calcula el pago de cada una por tarea y lo deja listo para la nómina. Las ventas a crédito quedan en la cartera con sus abonos.",
     "imagen": {
@@ -152,11 +296,28 @@
       "caption": "Registro de producción: empleado, tarea, cantidad y valor. Interfaz real con datos de demostración."
     },
     "faq": [
-      ["¿Sirve para otro depósito o taller?", "Sí. Las tareas, los precios, los empleados y las sedes se configuran según cada negocio."],
-      ["¿Mis operarios necesitan computador?", "No. Pueden reportar desde el celular o por mensaje."],
-      ["¿Qué pasa si registro dos veces lo mismo?", "El registro del día se fija: reemplaza el anterior en lugar de sumarse."],
-      ["¿Puedo ver una demostración?", "Sí. Escríbenos y te la mostramos con datos de ejemplo."]
+      [
+        "¿Sirve para otro depósito o taller?",
+        "Sí. Las tareas, los precios, los empleados y las sedes se configuran según cada negocio."
+      ],
+      [
+        "¿Mis operarios necesitan computador?",
+        "No. Pueden reportar desde el celular o por mensaje."
+      ],
+      [
+        "¿Qué pasa si registro dos veces lo mismo?",
+        "El registro del día se fija: reemplaza el anterior en lugar de sumarse."
+      ],
+      [
+        "¿Puedo ver una demostración?",
+        "Sí. Escríbenos y te la mostramos con datos de ejemplo."
+      ]
     ],
-    "sector": ["/sistemas/para-depositos-de-madera/", "Ver el sistema para depósitos de madera"]
+    "sector": [
+      "/sistemas/para-depositos-de-madera/",
+      "Ver el sistema para depósitos de madera"
+    ],
+    "publicado": "2026-12-01",
+    "modificado": "2026-12-01"
   }
 ]

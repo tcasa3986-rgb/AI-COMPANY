@@ -80,6 +80,7 @@
     "main_links": [
       "/",
       "/contacto/",
+      "/herramientas/calculadora-peso-lamina/",
       "/casos/ferre-laser/",
       "/casos/jd-metales/",
       "/assets/work/ferre-inventario-retales.jpg",
@@ -88,7 +89,7 @@
       "/casos/jd-metales/",
       "/contacto/"
     ],
-    "main_text_sha256": "6cb6bf162db0c7ba8ccbf314d422ba63a5119b94136d20a85202f84b126159ec"
+    "main_text_sha256": "cb2f384fb3434a6b2ba17a5952be23729c96ee3fab69bfffd1e8fb89b2c2cbfa"
   },
   "/sistemas/para-ferreterias/": {
     "title": "Software para ferreterías y materiales | AI Company CO",
@@ -4175,5 +4176,19 @@
       "/contacto/"
     ],
     "main_text_sha256": "0d1e1ab46fbc9e155a00ba285e617f3011ab2f7592e14bd4e972cecfd3b7e258"
+  },
+  "/herramientas/calculadora-peso-lamina/": {
+    "title": "Calculadora de peso de lámina de acero, inoxidable y aluminio | AI Company CO",
+    "description": "Calcula gratis el peso de una lámina de acero, inoxidable, aluminio, bronce o cobre con sus medidas y su espesor o calibre. Incluye la fórmula y una tabla de calibres.",
+    "h1": "Calculadora de peso de lámina",
+    "canonical": "https://aicompanyco.com/herramientas/calculadora-peso-lamina/",
+    "robots": "index,follow,max-image-preview:large",
+    "noindex": false,
+    "main_links": [
+      "/",
+      "/sistemas/para-corte-laser/",
+      "/contacto/"
+    ],
+    "main_text_sha256": "6750527b48536139c11c101455fa5442f55e8ddb61d52efcdbb896afbae9f71c"
   }
 }

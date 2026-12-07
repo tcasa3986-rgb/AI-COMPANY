@@ -35,9 +35,9 @@
     "description": "Software para talleres de corte láser: inventario por peso, pedidos, producción, cotización y cartera según tu operación.",
     "noindex": false,
     "file": "sistemas/para-corte-laser/index.html",
-    "hash": "4e0032cdce03c5dded066b6370c130ddbff5319512bb07ef43b0968deae04aec",
-    "contentHash": "3b366de4367c07e0541eb402a239f597ba2ed43417ad1beb1c0aab6952b606fa",
-    "lastmod": "2026-12-01"
+    "hash": "16c51e2e29e37b5e232b2363a4a780cc4229e376a1fbe6cc662f58a77b98d0ff",
+    "contentHash": "e2193a72d59e0c87fa810f2d05e8e035c55dc54ced483e66e1f95ea60c3a117f",
+    "lastmod": "2026-12-07"
   },
   {
     "route": "/sistemas/para-ferreterias/",
@@ -218,6 +218,16 @@
     "hash": "dbabccc3b5152b687f2ba03e4c972d14dcc4463a5c64ecc61a077f95dbfd9608",
     "contentHash": "2b1fc600885237bbf95336bbdb719eb3efd72a7b5eb3b36abcb8e9cc85cc8bbf",
     "lastmod": "2026-12-01"
+  },
+  {
+    "route": "/herramientas/calculadora-peso-lamina/",
+    "title": "Calculadora de peso de lámina de acero, inoxidable y aluminio | AI Company CO",
+    "description": "Calcula gratis el peso de una lámina de acero, inoxidable, aluminio, bronce o cobre con sus medidas y su espesor o calibre. Incluye la fórmula y una tabla de calibres.",
+    "noindex": false,
+    "file": "herramientas/calculadora-peso-lamina/index.html",
+    "hash": "9244d6e72665336250e9947e5a6dbb2031359e88f7c26f7a04f87fb03b2ab747",
+    "contentHash": "2ea99a35f2fa39f359fb4ac82561e3ada4ab3e039ef57dce5254df12869fa89b",
+    "lastmod": "2026-12-07"
   },
   {
     "route": "/precios/",
