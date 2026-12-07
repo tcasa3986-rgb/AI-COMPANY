@@ -12,3 +12,8 @@
 .approved-laptop-screen a{position:relative;overflow:hidden;border-radius:3px}
 .approved-laptop-screen a:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(118deg,#ffffff1f 0%,#ffffff08 28%,transparent 42%)}
 .approved-laptop-screen img{aspect-ratio:1276/797;object-fit:cover}
+/* Seccion «Dos formas de empezar» */
+.approved-start .approved-service-grid{grid-template-columns:1fr 1fr}
+.approved-cases-line{margin:28px 0 0;font-size:15px;color:#4b4b5a}
+.approved-cases-line a{color:#4C168E;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.approved-start .approved-service-grid{grid-template-columns:1fr;max-width:650px;margin:auto}}
